@@ -1,0 +1,17 @@
+-- config.json --
+{
+  "license": "MIT",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "scoop": {},
+    "winget": {},
+    "chocolatey": {},
+    "ebuild-binary": {
+      "category": "net-misc"
+    }
+  }
+}
+-- adoption-blockers.txt --
+Discover project_name podcastcdrmanager and binary from GoReleaser. Confirm package identity transition rather than duplicating names; preserve/select ARMv6. Remove manual-gh-release competing publisher and use one draft/attach/finalise job. Verify receiver handover.
